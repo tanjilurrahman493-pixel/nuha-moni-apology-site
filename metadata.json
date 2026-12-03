@@ -1,0 +1,6 @@
+{
+  "name": "একটু অভিমান, একটু ভালোবাসা ❤️",
+  "description": "নুহা মনির জন্য ছোট্ট একটা আয়োজন — ভালোবাসা, আন্তরিকতা আর সুন্দর বোঝাপড়ার চিঠি।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
